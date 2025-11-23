@@ -1,0 +1,102 @@
+@import url('https://fonts.googleapis.com/css2?family=Pacifico&display=swap');
+
+.cute-text {
+  font-family: "Gill Sans", sans-serif;
+  font-size: 2rem;
+
+}
+.container{
+  display: flex;
+  justify-content: center;
+}
+
+.carousel{
+  margin-top: 40px;
+
+ 
+ 
+}
+.AllCarousel{
+display: flex;
+}
+.HomeDiv{
+   width:100%;
+
+  display: flex;
+  gap:20px;
+  flex-direction: column;
+}
+
+.form-check-input:checked {
+  background-color: #FF78AC !important;
+  border-color: #FF78AC !important;
+}
+
+
+/* .ProductMain{
+  max-width:3000px;
+} */
+
+
+
+
+.Home1{
+  display: flex;
+  
+}
+.Home1A{
+  width:45%;
+}
+.Home1B{
+  width:65%;
+}
+
+.main{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  
+
+}
+.container{
+   display: flex;
+  flex-direction: column;
+  justify-content: center;
+  
+}
+
+.login{
+  /* margin-left: 20%;
+  margin-top: 10%;
+  margin-bottom: 10%;
+  padding-left: 10px;
+  border-left: 4px solid #FF78AC;
+  
+  box-shadow: 4px; */
+  padding-left: 10%;
+  padding-right: 10%;
+  padding-top: 10%;
+  width:50%;
+}
+
+.loginMain{
+  display: flex;
+}
+
+.SignupMain{
+  display: flex;
+
+
+}
+.signupform{
+  width:55%;
+    padding-top: 12%;
+    padding-left: 10%;
+      padding-right: 5%;
+    
+}
+
+/* App.css ya Product.css me */
+.ProductDiv {
+  
+}
